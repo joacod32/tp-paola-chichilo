@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cantina Chichilo de Buenos Aires</title>
+  <meta name="description" content="Cantina Chichilo en Buenos Aires: tradición italiana desde 1956, especialidades, postres y galería de fotos.">
+  <meta name="keywords" content="cantina chichilo, restaurante, buenos aires, comida italiana, tiramisu, mondongo, caracoles">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <header>
+    <h1>Cantina Chichilo de Buenos Aires</h1>
+  </header>
+
+  <nav>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#galeria">Galería</a>
+    <a href="#reservas">Reservas</a>
+  </nav>
+
+  <main>
+    
+    <section id="especialidades">
+      <h2>Especialidades</h2>
+
+      <h3 class="categoria">Entradas</h3>
+      <div class="especialidades-container">
+        <div class="especialidad">
+          <img src="ranas a la provenal.jpg" alt="Ranas a la Provenzal">
+          <h4>Ranas a la Provenzal</h4>
+          <p>Ranas cocinadas al estilo provenzal con ajo y perejil.</p>
+        </div>
+
+        <div class="especialidad">
+          <img src="caracoles .jpg" alt="Caracoles a la Bordaleza">
+          <h4>Caracoles a la Bordaleza</h4>
+          <p>Caracoles con salsa bordelesa, manteca y hierbas aromáticas.</p>
+        </div>
+      </div>
+
+      <h3 class="categoria">Comida Principal</h3>
+      <div class="especialidades-container">
+        <div class="especialidad">
+          <img src="rabas.jpg" alt="Rabás a la Calabria">
+          <h4>Rabás a la Calabria</h4>
+          <p>Calamares fritos con un toque picante típico de Calabria.</p>
+        </div>
+
+        <div class="especialidad">
+          <img src="fusilli.webp" alt="Fusiles al Fierrito">
+          <h4>Fusiles al Fierrito</h4>
+          <p>Pasta fusiles con salsa especial a base de tomate y especias.</p>
+        </div>
+
+        <div class="especialidad">
+          <img src="tallarines-con-pollo-al-verdeo-foto-principal.webp" alt="Tallarines al Verdeo con Longaniza">
+          <h4>Tallarines al Verdeo con Longaniza</h4>
+          <p>Tallarines frescos con verdeo y longaniza salteada.</p>
+        </div>
+      </div>
+
+      <h3 class="categoria">Bebidas</h3>
+      <div class="especialidades-container">
+        <div class="especialidad">
+          <img src="vino tinto.jpg" alt="Vino Tinto">
+          <h4>Vino Tinto</h4>
+          <p>Vino tinto de selección especial de la casa.</p>
+        </div>
+
+        <div class="especialidad">
+          <img src="cerveza.jpg" alt="Cerveza Artesanal">
+          <h4>Cerveza Artesanal</h4>
+          <p>Cerveza artesanal de barril, refrescante y con aroma intenso.</p>
+        </div>
+      </div>
+
+      <h3 class="categoria">Postres</h3>
+      <div class="especialidades-container">
+        <div class="especialidad">
+          <img src="tiramisu.jpg" alt="Tiramisu Calabres">
+          <h4>Tiramisu Calabres</h4>
+          <p>Postre tradicional con café, queso mascarpone y cacao.</p>
+        </div>
+
+        <div class="especialidad">
+          <img src="panqueques dulce.jpg" alt="Panqueque con Dulce de Leche">
+          <h4>Panqueque con Dulce de Leche</h4>
+          <p>Delicioso panqueque relleno de dulce de leche y crema.</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="galeria">
+      <h2>Galería de Fotos</h2>
+      <div class="gallery">
+        <div class="imagen"><img src="agustin.jpg" alt="Imagen 1"></div>
+        <div class="imagen"><img src="download.jpg" alt="Imagen 2"></div>
+        <div class="imagen"><img src="clientecaracoles2024.jpg" alt="Imagen 3"></div>
+        <div class="imagen"><img src="download3.jpg" alt="Imagen 4"></div>
+        <div class="imagen"><img src="P1000757.jpg" alt="Imagen 5"></div>
+        <div class="imagen"><img src="IMG_20181013_130822_125.jpg" alt="Imagen 6"></div>
+      </div>
+    </section>
+
+    <section id="reservas">
+      <h2>Reservá tu mesa</h2>
+
+      <form method="POST" action="script.php" class="contact-form" autocomplete="off">
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,50}">
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" required maxlength="11" pattern="\d{11}">
+
+        <label for="personas">Cantidad de personas:</label>
+        <input type="number" id="personas" name="personas" min="1" max="10" required>
+
+        <label for="fecha">Fecha de la reserva:</label>
+        <input type="date" id="fecha" name="fecha" required>
+
+        <label for="hora">Hora:</label>
+        <input type="time" id="hora" name="hora" required>
+
+        <label for="mensaje">Comentarios (opcional):</label>
+        <textarea id="mensaje" name="mensaje" rows="3"></textarea>
+
+        <button type="submit">Guardar Reserva</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cantina Chichilo de Buenos Aires</p>
+    <p>Dirección: Camarones 1901, CABA | Tel: 011-4584-1263</p>
+    <p>Horarios: Jueves a sábados 20:30-23:30 | Sábados y domingos almuerzo 12:30-14:30</p>
+  </footer>
+</body>
+</html>
